@@ -1,0 +1,8 @@
+# Optional: Wrangler config for local dev/testing of Pages Functions.
+# Cloudflare Pages deploy biasanya diatur dari dashboard.
+name = "varsha-fruits-and-goods"
+compatibility_date = "2025-01-01"
+
+# This is for Workers; Pages uses its own build settings.
+# But you can still use wrangler pages dev with:
+#   npx wrangler pages dev dist --compatibility-date=2025-01-01

@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2025-12-23T08:43:41.383Z",
+  "sourceUrl": "https://019b4a59-c0c7-7645-9335-9d9f896df209.arena.site/?embed=true",
+  "notes": "ZIP dibuat dari aplikasi (client-side). Jika file tidak bisa di-fetch dari deploy (mis. Cloudflare Pages hanya serve dist/), digunakan fallback template yang sudah final.",
+  "files": [
+    "index.html",
+    "dist/index.html",
+    "package.json",
+    "server.js",
+    "wrangler.toml",
+    "README_DEPLOY.md",
+    "functions/api/jsonbin/b.js",
+    "functions/api/jsonbin/b/[id].js",
+    "functions/api/jsonbin/b/[id]/latest.js"
+  ]
+}
